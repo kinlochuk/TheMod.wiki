@@ -1,0 +1,2 @@
+Welcome to the TheMod wiki!
+This project is a minecraft mod being made as an experiment in the spare time of some uni students. Development will be spontaneous (if any), and there is no planned features or roadmap, just make it up as we go along. We have a lot of other work so we are unlikely to work on this much..
